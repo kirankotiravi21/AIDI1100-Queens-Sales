@@ -1,0 +1,18 @@
+{
+  "model_version": "a4-tree-1",
+  "training_start": "2025-01-01",
+  "training_end": "2025-06-30",
+  "pluto_version": "24v2",
+  "features": [
+    "zipcode",
+    "building_class",
+    "lot_area",
+    "residential_units",
+    "building_age"
+  ],
+  "threshold": 0.5,
+  "sklearn_version": "1.8.0",
+  "selection_config": "04_tree_grid.json",
+  "max_depth": 4,
+  "min_samples_leaf": 50
+}

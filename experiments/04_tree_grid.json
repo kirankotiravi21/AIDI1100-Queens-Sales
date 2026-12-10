@@ -1,0 +1,11 @@
+{
+  "model": "tree",
+  "grid": {
+    "max_depth": [
+      2,
+      3,
+      4
+    ]
+  },
+  "expectation": "Depth 2 may generalize better across months, while depth 4 may fit noisy splits."
+}

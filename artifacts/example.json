@@ -1,0 +1,51 @@
+{
+  "bbl": [
+    4,
+    1183,
+    46
+  ],
+  "sale_date": "2025-01-02",
+  "pluto": {
+    "zipcode": "11377.0",
+    "bldgclass": "B3",
+    "lotarea": 1440.0,
+    "unitsres": 2.0,
+    "yearbuilt": 1940.0
+  },
+  "features": {
+    "zipcode": "11377",
+    "building_class": "B3",
+    "lot_area": 1440.0,
+    "residential_units": 2.0,
+    "building_age": 85
+  },
+  "probability_above_median": 0.42487046632124353,
+  "above_median": 0,
+  "path": [
+    {
+      "feature": "categorical__building_class_A5",
+      "value": 0.0,
+      "operator": "<=",
+      "cutoff": 0.5
+    },
+    {
+      "feature": "numeric__residential_units",
+      "value": 2.0,
+      "operator": ">",
+      "cutoff": 1.5
+    },
+    {
+      "feature": "numeric__lot_area",
+      "value": 1440.0,
+      "operator": "<=",
+      "cutoff": 2604.0
+    },
+    {
+      "feature": "categorical__building_class_B3",
+      "value": 1.0,
+      "operator": ">",
+      "cutoff": 0.5
+    }
+  ],
+  "leaf_training_rows": 193
+}

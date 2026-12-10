@@ -1,0 +1,9 @@
+{
+  "model": "logistic",
+  "grid": {
+    "C": [
+      1
+    ]
+  },
+  "expectation": "ZIP and property characteristics should improve Brier over the constant benchmark."
+}

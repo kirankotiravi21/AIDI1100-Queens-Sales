@@ -1,0 +1,5 @@
+{
+  "model": "benchmark",
+  "grid": {},
+  "expectation": "The training positive rate should be a competitive baseline because the classes are nearly balanced."
+}

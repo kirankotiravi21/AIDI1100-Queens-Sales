@@ -1,0 +1,9 @@
+{
+  "model": "tree",
+  "grid": {
+    "max_depth": [
+      3
+    ]
+  },
+  "expectation": "A shallow tree may improve on logistic if lot size or age has a useful cutoff."
+}

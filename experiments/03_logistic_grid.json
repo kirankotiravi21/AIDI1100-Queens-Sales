@@ -1,0 +1,11 @@
+{
+  "model": "logistic",
+  "grid": {
+    "C": [
+      0.1,
+      1,
+      10
+    ]
+  },
+  "expectation": "Stronger regularization may help when a ZIP has few training sales."
+}

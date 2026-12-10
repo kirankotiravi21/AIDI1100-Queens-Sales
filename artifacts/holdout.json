@@ -1,0 +1,27 @@
+{
+  "selection_cv_brier": 0.2139887122064313,
+  "development_positive_rate": 0.5413333333333333,
+  "holdout_positive_rate": 0.5308880308880309,
+  "drift": {
+    "lot_area": {
+      "total_variation": 0.014921492921492932,
+      "medians": [
+        2837.0,
+        2900.0
+      ]
+    },
+    "building_age": {
+      "total_variation": 0.020649420849420865,
+      "medians": [
+        90.0,
+        90.0
+      ]
+    },
+    "zipcode": {
+      "total_variation": 0.06456229086229087
+    }
+  },
+  "root_feature": "categorical__building_class_A5",
+  "root_cutoff": 0.5,
+  "holdout_brier": 0.21164767964285577
+}
